@@ -4,29 +4,13 @@
 
 <img src="https://avatars.githubusercontent.com/u/190379541?v=4" alt="XreatLabs Logo" width="150" style="border-radius: 50%;">
 
-### Simplifying installation and automation for developers worldwide
+### Open-source Minecraft plugins, mods and hosting tools
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/AWFDVKTFus)
+[![Docs](https://img.shields.io/badge/Docs-Read-FF8C42?style=for-the-badge&logo=readthedocs&logoColor=white)](https://docs.xreatlabs.space)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/AWFDVKTFus)
 [![Website](https://img.shields.io/badge/Website-xreatlabs.space-00bcd4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xreatlabs.space)
-[![GitHub](https://img.shields.io/badge/GitHub-XreatLabs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XreatLabs)
-
----
-
-*We create **quick installation scripts**, automation tools, and integration solutions to make setup effortless.*
 
 </div>
-
-<br>
-
-## What We Do
-
-At **XreatLabz**, our mission is to make complex setups simple. We focus on **automation**, **installer scripts**, and **integration tools** for developers, hosting providers, and open-source projects.
-
-| | |
-|:---:|:---|
-| :zap: | **Speed** — Get running in minutes, not hours |
-| :jigsaw: | **Simplicity** — Clear, clean, and consistent tools |
-| :globe_with_meridians: | **Open Source** — Building with transparency and collaboration |
 
 <br>
 
@@ -36,56 +20,56 @@ At **XreatLabz**, our mission is to make complex setups simple. We focus on **au
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4ac.png" width="20"> XDiscordUltimate
-**The Ultimate Discord-Minecraft Integration**
+### :speech_balloon: XDiscordUltimate
+**Discord and Minecraft, connected**
 
-[![Stars](https://img.shields.io/github/stars/XreatLabz/XDiscordUltimate?style=flat-square&color=yellow)](https://github.com/XreatLabz/XDiscordUltimate)
-[![Version](https://img.shields.io/badge/MC-1.16.5+-green?style=flat-square)](https://github.com/XreatLabz/XDiscordUltimate)
+[![Stars](https://img.shields.io/github/stars/XreatLabs/XDiscordUltimate?style=flat-square&color=yellow)](https://github.com/XreatLabs/XDiscordUltimate)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5_to_26.x-green?style=flat-square)
 
-Chat bridge, verification system, tickets, moderation, player stats, and much more — all in one plugin.
+Chat bridge, account linking, tickets, moderation and player stats in one plugin.
 
-[**View Project →**](https://github.com/XreatLabz/XDiscordUltimate)
+[**Download**](https://modrinth.com/plugin/xdiscordultimate) · [**Docs**](https://docs.xreatlabs.space/xdiscord) · [**Source**](https://github.com/XreatLabs/XDiscordUltimate)
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f388.png" width="20"> Helium
-**Modern Pterodactyl Dashboard**
+### :shield: NexAuth
+**Login and registration**
 
-[![Stars](https://img.shields.io/github/stars/XreatLabz/Helium?style=flat-square&color=yellow)](https://github.com/XreatLabz/Helium)
-[![Release](https://img.shields.io/github/v/release/XreatLabz/Helium?style=flat-square&color=blue)](https://github.com/XreatLabz/Helium)
+[![Stars](https://img.shields.io/github/stars/XreatLabs/NexAuth?style=flat-square&color=yellow)](https://github.com/XreatLabs/NexAuth)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.20_to_26.4.1-green?style=flat-square)
 
-High-performance client dashboard with Discord OAuth2, AFK rewards, resource store, and premium features.
+Protects accounts on Velocity networks and Paper servers, with automatic login for premium players. In beta.
 
-[**View Project →**](https://github.com/XreatLabz/Helium)
+[**Download**](https://modrinth.com/plugin/nexauth) · [**Docs**](https://docs.xreatlabs.space/nexauth) · [**Source**](https://github.com/XreatLabs/NexAuth)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3af.png" width="20"> ctl-tiertagger
-**PvP Tier Display Mod**
+### :rocket: XreatOptimizer
+**Stable TPS under load**
 
-[![Stars](https://img.shields.io/github/stars/XreatLabz/ctl-tiertagger?style=flat-square&color=yellow)](https://github.com/XreatLabz/ctl-tiertagger)
-[![Fabric](https://img.shields.io/badge/Fabric-1.21.x-db8449?style=flat-square)](https://github.com/XreatLabz/ctl-tiertagger)
+[![Stars](https://img.shields.io/github/stars/XreatLabs/Xreatoptimizer?style=flat-square&color=yellow)](https://github.com/XreatLabs/Xreatoptimizer)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5_to_26.4.1-green?style=flat-square)
 
-Minecraft Fabric mod that displays player PvP tiers from Central TierList directly in nametags.
+Lowers simulation distance, view distance and mob caps when ticks get too expensive, and restores them afterwards.
 
-[**View Project →**](https://github.com/XreatLabz/ctl-tiertagger)
+[**Download**](https://modrinth.com/plugin/xreatoptimizer) · [**Docs**](https://docs.xreatlabs.space/xreatoptimizer) · [**Source**](https://github.com/XreatLabs/Xreatoptimizer)
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f680.png" width="20"> XreatOptimizer
-**All-in-One Server Performance**
+### :balloon: Helium
+**Client dashboard for Pterodactyl**
 
-[![Stars](https://img.shields.io/github/stars/XreatLabz/Xreatoptimizer?style=flat-square&color=yellow)](https://github.com/XreatLabz/Xreatoptimizer)
-[![MC](https://img.shields.io/badge/MC-1.8--1.21.10-orange?style=flat-square)](https://github.com/XreatLabz/Xreatoptimizer)
+[![Stars](https://img.shields.io/github/stars/XreatLabs/Helium?style=flat-square&color=yellow)](https://github.com/XreatLabs/Helium)
+![Node.js](https://img.shields.io/badge/Node.js-16+-339933?style=flat-square)
 
-Enterprise-grade optimization combining Hibernate, Chunky, ClearLag & more into one powerful plugin.
+Customers log in with Discord, create their own servers and earn coins for more resources.
 
-[**View Project →**](https://github.com/XreatLabz/Xreatoptimizer)
+[**Docs**](https://docs.xreatlabs.space/helium) · [**Source**](https://github.com/XreatLabs/Helium)
 
 </td>
 </tr>
@@ -95,11 +79,13 @@ Enterprise-grade optimization combining Hibernate, Chunky, ClearLag & more into 
 
 ## More Projects
 
-| Project | Description | |
-|:--------|:------------|:-:|
-| **EnderVault** | Expandable ender chests with GUI & dual currency system | [![View](https://img.shields.io/badge/-View-blue?style=flat-square)](https://github.com/XreatLabz/EnderVault) |
-| **NexAuth** | Multiplatform authentication plugin with 2FA & premium auto-login | [![View](https://img.shields.io/badge/-View-blue?style=flat-square)](https://github.com/XreatLabz/NexAuth) |
-| **NexLimbo** | Lightweight limbo server implementation | [![View](https://img.shields.io/badge/-View-blue?style=flat-square)](https://github.com/XreatLabz/NexLimbo) |
+| Project | Description | Links |
+|:--------|:------------|:------|
+| **EnderVaults** | Open your ender chest anywhere and unlock more of them | [Download](https://modrinth.com/plugin/endervault-mc) · [Docs](https://docs.xreatlabs.space/endervault) · [Source](https://github.com/XreatLabs/EnderVault) |
+| **CTL TierTagger** | Fabric mod that shows [Central TierList](https://centraltierlist.com) PvP tiers next to player names | [Download](https://modrinth.com/mod/ctl-tiertagger) |
+| **RevPrac** | PvP practice core with duels, queues, kits and ratings. In development | [Docs](https://docs.xreatlabs.space/revprac) · [Source](https://github.com/XreatLabs/RevPrac) |
+| **NexLimbo** | Small limbo server for Velocity, BungeeCord or standalone use | [Docs](https://docs.xreatlabs.space/nexlimbo) · [Source](https://github.com/XreatLabs/NexLimbo) |
+| **Panel Installer** | Script that installs game server panels on Ubuntu and Debian | [Source](https://github.com/XreatLabs/Panel-installer) |
 
 <br>
 
