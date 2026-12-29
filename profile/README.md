@@ -82,7 +82,6 @@ Customers log in with Discord, create their own servers and earn coins for more 
 | Project | Description | Links |
 |:--------|:------------|:------|
 | **EnderVaults** | Open your ender chest anywhere and unlock more of them | [Download](https://modrinth.com/plugin/endervault-mc) · [Docs](https://docs.xreatlabs.space/endervault) · [Source](https://github.com/XreatLabs/EnderVault) |
-| **CTL TierTagger** | Fabric mod that shows [Central TierList](https://centraltierlist.com) PvP tiers next to player names | [Download](https://modrinth.com/mod/ctl-tiertagger) |
 | **RevPrac** | PvP practice core with duels, queues, kits and ratings. In development | [Docs](https://docs.xreatlabs.space/revprac) · [Source](https://github.com/XreatLabs/RevPrac) |
 | **NexLimbo** | Small limbo server for Velocity, BungeeCord or standalone use | [Docs](https://docs.xreatlabs.space/nexlimbo) · [Source](https://github.com/XreatLabs/NexLimbo) |
 | **Panel Installer** | Script that installs game server panels on Ubuntu and Debian | [Source](https://github.com/XreatLabs/Panel-installer) |
